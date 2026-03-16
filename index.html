@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siddhartha Adhikari</title>
+    <link rel="icon" href="hero.jpg" type="image/svg+xml">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <a href="portfolio.html">Siddhartha <span>Adhikari</span></a>
+            </div>
+            <button class="hamburger-menu" aria-label="Toggle navigation" onclick="toggleMenu()">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home" aria-labelledby="hero-heading">
+            <div class="hero-inner">
+                <div class="hero-image" aria-hidden="true">
+                    <img src="hero.jpg" alt="Siddhartha Adhikari" loading="lazy" onerror="this.onerror=null; this.src='https://via.placeholder.com/260?text=Your+Photo';">
+                </div>
+                <div class="hero-text">
+                    <h1 id="hero-heading">Hi, I'm SIDDHARTHA ADHIKARI</h1>
+                    <p>Front‑end developer &amp; designer who builds clean, fast, and accessible web experiences.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn">See my work</a>
+                        <a href="#skills" class="btn btn-secondary">My skills</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
+            <p>I'm a web developer who loves building clean, responsive and accessible websites. With a background in design, I pay close attention to detail and make sure every project I work on looks great and functions well.</p>
+        </section>
+
+        <section class="skills" id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, JavaScript, responsive design</p>
+                    <div class="skill-bar" aria-label="HTML, CSS, JavaScript proficiency"><div class="skill-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <h3>Front-End Frameworks</h3>
+                    <p>React, Vue, Tailwind, component-driven UI</p>
+                    <div class="skill-bar" aria-label="Front-End Framework proficiency"><div class="skill-fill" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <h3>Design &amp; UX</h3>
+                    <p>Responsive layouts, accessibility, interaction design</p>
+                    <div class="skill-bar" aria-label="Design proficiency"><div class="skill-fill" style="width: 85%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Selected Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="gift1.avif" alt="Gift Shop screenshot" loading="lazy">
+                    <h3>giftshop</h3>
+                    <p>A short description of the first project. Technologies: HTML, CSS, JavaScript.</p>
+                    <a href="index.html" class="project-link">View Details</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contact" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">Get in Touch</h2>
+            <p>Feel free to reach out via email or through social links below.</p>
+            <ul class="social-links">
+                <li><a href="https://github.com/siddhartha212" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/siddhartha-adhikari-2b90b2393/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SIDDHARTHA ADHIKARI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
